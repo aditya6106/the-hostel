@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Display</title>
+    <link rel="stylesheet" href="filter.css">
+</head>
+<body>
+    <div class="search-bar">
+        <input type="text" id="search-input" placeholder="Search by City/State(India)" oninput="filterProducts()">
+    </div>
+    <div class="products">   
+        <div class="product" id="Ghaziabad"data-category="UP">
+            <img src="/assets/about-2.jpeg" alt="room 1">
+            <p>Ghaziabad,UP</p>
+           <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Udaipur" data-category="Rajasthan" >
+            <img src="/assets/room-2.jpeg" alt="room 2">
+            <p>Udaipur,Rajasthan</p>
+            <b><p>&#8377;8,000</p></b>
+        </div>
+        <div class="product" id="Noida" data-category="UP">
+            <img src="/assets/room-3.jpg" alt="room 3">
+            <p>Noida,UP</p>
+            <b><p>&#8377;10000</p></b>
+        </div>
+        <div class="product" id="Bengaluru" data-category="Karnataka" >
+            <img src="/assets/room-4.jpg" height="250px" alt="room 4">
+            <p>Bengaluru,Karnataka</p>
+            <b><p>&#8377;50000</p></b>
+        </div>
+        <div class="product" id="Chennai" data-category="Tamil Nadu" >
+            <img src="/assets/room-5.jpg" height="250px" alt="room 5">
+            <p>Chennai,Tamil Nadu</p>
+            <b><p>&#8377;100000</p></b>
+        </div>
+        <div class="product" id="Ballari" data-category="Karnataka">
+            <img src="/assets/room-6.jpg" height="250px" alt="room 6">
+            <p>Ballari,Karnataka</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Delhi" data-category="Delhi">
+            <img src="/assets/room-7.jpeg" height="250px" alt="room 7">
+            <p>Delhi</p>
+            <b><p>&#8377;80000</p></b>
+        </div>
+        <div class="product" id="Jodhpur" data-category="Rajasthan" >
+            <img src="/assets/room-8.jpg" height="250px" alt="room 8">
+            <p>Jodhpur,Rajasthan</p>
+            <b><p>&#8377;90000</p></b>
+        </div>
+        <div class="product" id="Varanasi" data-category="UP">
+            <img src="/assets/room-9.jpg" height="250px" alt="room 9">
+            <p>Varanasi,UP</p>
+            <b><p>&#8377;100000</p></b>
+        </div>
+        <div class="product" id="Lucknow" data-category="UP">
+            <img src="/assets/room-10.jpeg" height="250px" alt="room 10">
+            <p>Lucknow,UP</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Delhi" data-category="Delhi">
+            <img src="/assets/room-11.jpeg" height="250px" alt="room 11">
+            <p>Delhi</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Rourkela" data-category="Odisha">
+            <img src="/assets/room-12.jpeg" height="250px" alt="room 12">
+            <p>Rourkela,Odisha</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Mumbai" data-category="Maharashtra">
+            <img src="/assets/room-13.jpeg" height="250px" alt="room 13">
+            <p>Mumbai,Maharashtra</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Mumbai" data-category="Maharasthra">
+            <img src="/assets/room-14.jpeg" height="250px" alt="room 14">
+            <p>Mumbai,Maharasthra</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Bhubaneshwar" data-category="Odisha">
+            <img src="/assets/room-15.jpeg" height="250px" alt="room 15">
+            <p>Bhubaneshwar,Odisha</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Ghaziabad" data-category="UP">
+            <img src="/assets/room-16.jpeg" height="250px" alt="room 16">
+            <p>Ghaziabad,UP</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Ballari" data-category="Karnataka">
+            <img src="/assets/room-17.jpeg" height="250px" alt="room  17">
+            <p>Ballari,Karnataka</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Delhi" data-category="Delhi">
+            <img src="/assets/room-18.jpeg" height="250px" alt="room 18">
+            <p>Delhi</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Bhubaneshwar" data-category="Odisha" >
+            <img src="/assets/room-19.jpeg" height="250px" alt="room 19">
+            <p>Bhubaneshwar,Odisha</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Mumbai" data-category="Maharasthra">
+            <img src="/assets/room-20.jpeg" height="250px" alt="room 20">
+            <p>Mumbai,Maharasthra</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Ballari" data-category="Karnataka">
+            <img src="/assets/room-21.jpeg" height="250px" alt="room 21">
+            <p>Ballari,Karnataka</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Varanasi" data-category="UP">
+            <img src="/assets/room-22.jpeg" height="250px" alt="room 22">
+            <p>Varanasi,UP</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Ghaziabad" data-category="UP">
+            <img src="/assets/room-23.jpeg" height="250px" alt="room 23">
+            <p>Ghaziabad,UP</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Varanasi" data-category="UP">
+            <img src="/assets/room-24.jpeg" height="250px" alt="room 24">
+            <p>Varanasi,UP</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Rourkela" data-category="Odisha">
+            <img src="/assets/room-25.jpeg" height="250px" alt="rroom 25">
+            <p>Rourkela,Odisha</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Ghaziabad" data-category="UP">
+            <img src="/assets/room-26.jpeg" height="250px" alt="room 26">
+            <p>Ghaziabad,UP</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Ghaziabad" data-category="UP">
+            <img src="/assets/room-27.jpeg" height="250px" alt="room 27">
+            <p>Ghaziabad,UP</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+        <div class="product" id="Rourkela" data-category="Odisha">
+            <img src="/assets/room-28.jpeg" height="250px" alt="room 28">
+            <p>Rourkela,Odisha</p>
+            <b><p>&#8377;60,000</p></b>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
